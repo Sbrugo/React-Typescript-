@@ -7,6 +7,6 @@ export interface Applicant {
   phone?: string;
   appliedAt: string;
   status: ApplicantStatus;
-  notes: string;
+  notes?: string;
   avatarUrl?: string;
 }
