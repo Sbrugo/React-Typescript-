@@ -1,12 +1,8 @@
 import './App.css';
+import ApplicantsPage from './features/applicants/ApplicantsPage';
 
 function App() {
-  return (
-    <div className="min-h-screen p-6">
-      <h1>Applicant Manager</h1>
-      <p>Proyecto demo — empieza aquí</p>
-    </div>
-  );
+  return <ApplicantsPage />;
 }
 
 export default App;
