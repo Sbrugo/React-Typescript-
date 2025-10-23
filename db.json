@@ -1,0 +1,11 @@
+{
+  "applicants": [
+    {
+      "id": "1",
+      "name": "Sofía Brugo",
+      "email": "sofia@example.com",
+      "appliedAt": "2025-10-01T10:00:00.000Z",
+      "status": "submitted"
+    }
+  ]
+}
