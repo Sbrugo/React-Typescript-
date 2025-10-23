@@ -12,7 +12,7 @@ const schema = yup.object({
 type FormValues = {
   name: string;
   email: string;
-  phone?: string | void;
+  phone?: string | null;
 };
 
 export default function ApplicantForm({
